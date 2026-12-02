@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/anmoladhikari/"><img src="https://img.shields.io/badge/LinkedIn-anmoladhikari-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anmoladhikari03@gmail.com"><img src="https://img.shields.io/badge/Email-anmoladhikari03%40gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://pypi.org/project/pandas-mergeguard/"><img src="https://img.shields.io/pypi/v/pandas-mergeguard?label=pandas-mergeguard&logo=pypi&logoColor=white" alt="PyPI"></a>
+  <a href="https://pypi.org/project/pandas-mergeguard/"><img src="https://img.shields.io/pypi/v/pandas-mergeguard?label=pandas-mergeguard&logo=pypi&logoColor=white" alt="pandas-mergeguard on PyPI"></a>
+  <a href="https://pypi.org/project/chartaudit/"><img src="https://img.shields.io/pypi/v/chartaudit?label=chartaudit&logo=pypi&logoColor=white" alt="chartaudit on PyPI"></a>
 </p>
 
 ---
@@ -30,6 +31,7 @@ I work where **AI research, industry and social impact** meet: helping organisat
 
 | Project | What it does |
 |---|---|
+| **[chartaudit](https://github.com/AnmolAdhikari/chartaudit)** · `pip install chartaudit` | Catches misleading charts and statistics: Tufte's lie factor and data-ink ratio for matplotlib, plus Anscombe-style checks that flag curves, outliers and single points hiding behind a correlation. |
 | **[pandas-mergeguard](https://github.com/AnmolAdhikari/mergeguard)** · `pip install pandas-mergeguard` | Catches bad pandas merges before they corrupt your data: predicts exact output rows, flags many-to-many explosions, NaN-to-NaN joins and near-miss keys like `"C4"` vs `"c4 "`. |
 | **[Python_with_datascience](https://github.com/AnmolAdhikari/Python_with_datascience)** | Tutorials and projects on Python for data science, for beginners and experienced practitioners. |
 | **[Twitter-Sentiment-Analysis-Using-NLP](https://github.com/AnmolAdhikari/Twitter-Sentiment-Analysis-Using-NLP)** | Sentiment analysis of tweets with natural language processing. |
