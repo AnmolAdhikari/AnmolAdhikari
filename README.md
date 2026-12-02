@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/anmoladhikari/"><img src="https://img.shields.io/badge/LinkedIn-anmoladhikari-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anmoladhikari03@gmail.com"><img src="https://img.shields.io/badge/Email-anmoladhikari03%40gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://pypi.org/project/gapnet/"><img src="https://img.shields.io/pypi/v/gapnet?label=gapnet&logo=pypi&logoColor=white" alt="gapnet on PyPI"></a>
   <a href="https://pypi.org/project/pandas-mergeguard/"><img src="https://img.shields.io/pypi/v/pandas-mergeguard?label=pandas-mergeguard&logo=pypi&logoColor=white" alt="pandas-mergeguard on PyPI"></a>
   <a href="https://pypi.org/project/simpsonscan/"><img src="https://img.shields.io/pypi/v/simpsonscan?label=simpsonscan&logo=pypi&logoColor=white" alt="simpsonscan on PyPI"></a>
   <a href="https://pypi.org/project/chartaudit/"><img src="https://img.shields.io/pypi/v/chartaudit?label=chartaudit&logo=pypi&logoColor=white" alt="chartaudit on PyPI"></a>
@@ -23,7 +24,7 @@ I work where **AI research, industry and social impact** meet: helping organisat
 
 ## 🔬 Research & work
 
-- **AI research:** my PhD work focuses on machine learning, deep learning and their real-world application
+- **AI research:** my PhD work applies machine learning, deep learning and explainable AI to socioeconomic gaps in Nepal's education system; [gapnet](https://github.com/AnmolAdhikari/gapnet) grew out of it
 - **AI for social impact:** at RuralMindsAI I apply AI to real problems faced by rural communities and the people who serve them
 - **AI in industry:** ML-driven analytics, statistical modelling and decision support at Code Vatika
 - **AI education:** I design and teach Data Analytics, Machine Learning and AI curricula and mentor student projects
@@ -32,6 +33,7 @@ I work where **AI research, industry and social impact** meet: helping organisat
 
 | Project | What it does |
 |---|---|
+| **[gapnet](https://github.com/AnmolAdhikari/gapnet)** · `pip install gapnet` | 🧠 **Flagship research package.** An interpretable neural network (Keras 3: TensorFlow, PyTorch or JAX) that finds how feature effects differ between groups, e.g. *"income matters 1.6x more in Mountain districts"*, with confidence intervals and significance tests. As accurate as a black-box network, but explainable. |
 | **[simpsonscan](https://github.com/AnmolAdhikari/simpsonscan)** · `pip install simpsonscan` | Finds Simpson's paradoxes hiding in pandas data automatically: trends and rates that reverse when the data is split into groups, with significance tests and plain-English explanations. |
 | **[chartaudit](https://github.com/AnmolAdhikari/chartaudit)** · `pip install chartaudit` | Catches misleading charts and statistics: Tufte's lie factor and data-ink ratio for matplotlib, plus Anscombe-style checks that flag curves, outliers and single points hiding behind a correlation. |
 | **[pandas-mergeguard](https://github.com/AnmolAdhikari/mergeguard)** · `pip install pandas-mergeguard` | Catches bad pandas merges before they corrupt your data: predicts exact output rows, flags many-to-many explosions, NaN-to-NaN joins and near-miss keys like `"C4"` vs `"c4 "`. |
@@ -40,13 +42,16 @@ I work where **AI research, industry and social impact** meet: helping organisat
 
 ## 🧠 Focus areas
 
-`Machine Learning` · `Deep Learning` · `Applied AI` · `NLP` · `Data Analytics` · `Statistics` · `AI for Social Good` · `AI Education`
+`Machine Learning` · `Deep Learning` · `Explainable AI` · `Applied AI` · `NLP` · `Data Analytics` · `Statistics` · `AI for Social Good` · `AI Education`
 
 ## 🛠️ Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
