@@ -1,0 +1,51 @@
+<h1 align="center">Hi, I'm Anmol Adhikari 👋</h1>
+<h3 align="center">AI Researcher · PhD Scholar in Artificial Intelligence · Founder @ RuralMindsAI</h3>
+<p align="center">Machine Learning · Deep Learning · Applied AI · Data Analytics · AI Education</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anmoladhikari/"><img src="https://img.shields.io/badge/LinkedIn-anmoladhikari-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:anmoladhikari03@gmail.com"><img src="https://img.shields.io/badge/Email-anmoladhikari03%40gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://pypi.org/project/pandas-mergeguard/"><img src="https://img.shields.io/pypi/v/pandas-mergeguard?label=pandas-mergeguard&logo=pypi&logoColor=white" alt="PyPI"></a>
+</p>
+
+---
+
+I work where **AI research, industry and social impact** meet: helping organisations turn data into decisions, training the next generation of AI talent, and bringing AI to communities that tech usually leaves out.
+
+- 🎓 **PhD in Artificial Intelligence** (in progress): machine learning, deep learning and applied AI
+- 🚀 **Founder, RuralMindsAI**: making AI accessible and useful beyond urban tech hubs
+- 📊 **Senior Data Analyst @ Code Vatika**: turning complex datasets into business insight with ML and statistics
+- 🧑‍🏫 **Head of AI Specialization & Module Leader @ IIMS College**: Data Analytics, ML and AI curricula; final-year project mentoring
+- 📝 **Reviewer Board Member, Asian Journal of Computer Science**
+- 🎓 MSc Data Analytics, London Metropolitan University · 📍 Nepal
+
+## 🔬 Research & work
+
+- **AI research:** my PhD work focuses on machine learning, deep learning and their real-world application
+- **AI for social impact:** at RuralMindsAI I apply AI to real problems faced by rural communities and the people who serve them
+- **AI in industry:** ML-driven analytics, statistical modelling and decision support at Code Vatika
+- **AI education:** I design and teach Data Analytics, Machine Learning and AI curricula and mentor student projects
+
+## 🔧 Open source
+
+| Project | What it does |
+|---|---|
+| **[pandas-mergeguard](https://github.com/AnmolAdhikari/mergeguard)** · `pip install pandas-mergeguard` | Catches bad pandas merges before they corrupt your data: predicts exact output rows, flags many-to-many explosions, NaN-to-NaN joins and near-miss keys like `"C4"` vs `"c4 "`. |
+| **[Python_with_datascience](https://github.com/AnmolAdhikari/Python_with_datascience)** | Tutorials and projects on Python for data science, for beginners and experienced practitioners. |
+| **[Twitter-Sentiment-Analysis-Using-NLP](https://github.com/AnmolAdhikari/Twitter-Sentiment-Analysis-Using-NLP)** | Sentiment analysis of tweets with natural language processing. |
+
+## 🧠 Focus areas
+
+`Machine Learning` · `Deep Learning` · `Applied AI` · `NLP` · `Data Analytics` · `Statistics` · `AI for Social Good` · `AI Education`
+
+## 🛠️ Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+---
+
+<p align="center"><i>Good research, good teaching and good technology share the same DNA: clarity, curiosity, and making complex things useful for everyone.</i></p>
