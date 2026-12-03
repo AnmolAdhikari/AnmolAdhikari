@@ -7,6 +7,7 @@
   <a href="mailto:anmoladhikari03@gmail.com"><img src="https://img.shields.io/badge/Email-anmoladhikari03%40gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://pypi.org/project/gapnet/"><img src="https://img.shields.io/pypi/v/gapnet?label=gapnet&logo=pypi&logoColor=white" alt="gapnet on PyPI"></a>
   <a href="https://pypi.org/project/pandas-mergeguard/"><img src="https://img.shields.io/pypi/v/pandas-mergeguard?label=pandas-mergeguard&logo=pypi&logoColor=white" alt="pandas-mergeguard on PyPI"></a>
+  <a href="https://pypi.org/project/cheatcheck/"><img src="https://img.shields.io/pypi/v/cheatcheck?label=cheatcheck&logo=pypi&logoColor=white" alt="cheatcheck on PyPI"></a>
   <a href="https://pypi.org/project/nacheck/"><img src="https://img.shields.io/pypi/v/nacheck?label=nacheck&logo=pypi&logoColor=white" alt="nacheck on PyPI"></a>
   <a href="https://pypi.org/project/simpsonscan/"><img src="https://img.shields.io/pypi/v/simpsonscan?label=simpsonscan&logo=pypi&logoColor=white" alt="simpsonscan on PyPI"></a>
   <a href="https://pypi.org/project/chartaudit/"><img src="https://img.shields.io/pypi/v/chartaudit?label=chartaudit&logo=pypi&logoColor=white" alt="chartaudit on PyPI"></a>
@@ -35,6 +36,7 @@ I work where **AI research, industry and social impact** meet: helping organisat
 | Project | What it does |
 |---|---|
 | **[gapnet](https://github.com/AnmolAdhikari/gapnet)** · `pip install gapnet` | **Flagship research package.** An interpretable neural network (Keras 3: TensorFlow, PyTorch or JAX) that finds how feature effects differ between groups, e.g. *"income matters 1.6x more in Mountain districts"*, with confidence intervals and significance tests. As accurate as a black-box network, but explainable. |
+| **[cheatcheck](https://github.com/AnmolAdhikari/cheatcheck)** · `pip install cheatcheck` | Can your NLP dataset be solved without reading it? Finds giveaway words and partial-input shortcuts (hypothesis-only, length-only) in labelled text data, with confidence intervals and false-discovery control. Works with Nepali and other scripts. |
 | **[nacheck](https://github.com/AnmolAdhikari/nacheck)** · `pip install nacheck` | Finds every missing value in a pandas DataFrame, including hidden ones like `-999`, `"N/A"` and numbers stored as text. Shows where they are and whether the gaps are random, then recommends drop or fill for each column, with the reason. |
 | **[simpsonscan](https://github.com/AnmolAdhikari/simpsonscan)** · `pip install simpsonscan` | Finds Simpson's paradoxes hiding in pandas data automatically: trends and rates that reverse when the data is split into groups, with significance tests and plain-English explanations. |
 | **[chartaudit](https://github.com/AnmolAdhikari/chartaudit)** · `pip install chartaudit` | Catches misleading charts and statistics: Tufte's lie factor and data-ink ratio for matplotlib, plus Anscombe-style checks that flag curves, outliers and single points hiding behind a correlation. |
