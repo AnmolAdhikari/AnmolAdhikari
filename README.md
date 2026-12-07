@@ -19,12 +19,12 @@
 
 I work where **AI research, industry and social impact** meet: helping organisations turn data into decisions, training the next generation of AI talent, and bringing AI to communities that tech usually leaves out.
 
-- 🎓 **PhD in Artificial Intelligence** (in progress): machine learning, deep learning and applied AI
-- 🚀 **Founder, RuralMindsAI**: making AI accessible and useful beyond urban tech hubs
-- 📊 **Senior Data Analyst @ Code Vatika**: turning complex datasets into business insight with ML and statistics
-- 🧑‍🏫 **Head of AI Specialization & Module Leader @ IIMS College**: Data Analytics, ML and AI curricula; final-year project mentoring
-- 📝 **Reviewer Board Member, Asian Journal of Computer Science**
-- 🎓 MSc Data Analytics, London Metropolitan University · 📍 Nepal
+-  **PhD in Artificial Intelligence** (in progress): machine learning, deep learning and applied AI
+-  **Founder, RuralMindsAI**: making AI accessible and useful beyond urban tech hubs
+-  **Senior Data Analyst @ Code Vatika**: turning complex datasets into business insight with ML and statistics
+-  **Head of AI Specialization & Module Leader @ IIMS College**: Data Analytics, ML and AI curricula; final-year project mentoring
+-  **Reviewer Board Member, Asian Journal of Computer Science**
+-  MSc Data Analytics, London Metropolitan University · 📍 Nepal
 
 ## 🔬 Research & work
 
@@ -48,11 +48,11 @@ I work where **AI research, industry and social impact** meet: helping organisat
 | **[Python_with_datascience](https://github.com/AnmolAdhikari/Python_with_datascience)** | Tutorials and projects on Python for data science, for beginners and experienced practitioners. |
 | **[Twitter-Sentiment-Analysis-Using-NLP](https://github.com/AnmolAdhikari/Twitter-Sentiment-Analysis-Using-NLP)** | Sentiment analysis of tweets with natural language processing. |
 
-## 🧠 Focus areas
+##  Focus areas
 
 `Machine Learning` · `Deep Learning` · `Explainable AI` · `Applied AI` · `NLP` · `Data Analytics` · `Statistics` · `AI for Social Good` · `AI Education`
 
-## 🛠️ Tools
+##  Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
